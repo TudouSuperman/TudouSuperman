@@ -1,19 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Tudou Superman</title>
-  <desc id="desc">A dark game-inspired banner with a pixel planet and stars.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="256" viewBox="0 0 1200 256" role="img" aria-labelledby="title description">
+  <title id="title">TudouSuperman</title>
+  <desc id="description">Unity game development, with orbital paths around a steel-blue planet.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#20254c"/></linearGradient>
-    <linearGradient id="planet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8d784"/><stop offset="1" stop-color="#e99b61"/></linearGradient>
+    <linearGradient id="background" x2="1200" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b1322"/>
+      <stop offset=".57" stop-color="#111d32"/>
+      <stop offset="1" stop-color="#171c36"/>
+    </linearGradient>
+    <radialGradient id="atmosphere">
+      <stop stop-color="#8b94dc" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#8b94dc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="planet" x1="897" y1="55" x2="1035" y2="205" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#bbd8e7"/>
+      <stop offset=".43" stop-color="#6e8bb4"/>
+      <stop offset="1" stop-color="#31375d"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="792" y1="132" x2="1122" y2="132" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7daac6" stop-opacity=".16"/>
+      <stop offset=".55" stop-color="#c3e9f1"/>
+      <stop offset="1" stop-color="#a5a8ee" stop-opacity=".32"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#a3b8e1" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="banner"><rect width="1200" height="256" rx="18"/></clipPath>
+    <clipPath id="sphere"><circle cx="962" cy="128" r="74"/></clipPath>
   </defs>
-  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
-  <g fill="#fff" opacity=".5"><circle cx="75" cy="51" r="2"/><circle cx="680" cy="60" r="2"/><circle cx="754" cy="248" r="2"/><circle cx="1101" cy="62" r="2"/><circle cx="1131" cy="245" r="2"/><circle cx="620" cy="204" r="1.5"/><circle cx="828" cy="58" r="1.5"/></g>
-  <g fill="#a8e4d4" opacity=".8"><path d="M738 100h4v12h-4z M734 104h12v4h-12z"/><path d="M1090 172h4v12h-4z M1086 176h12v4h-12z"/></g>
-  <circle cx="953" cy="156" r="93" fill="#a8e4d4" opacity=".08"/>
-  <circle cx="953" cy="156" r="70" fill="url(#planet)"/>
-  <g fill="#c77a4f" opacity=".45"><rect x="914" y="118" width="21" height="12" rx="6"/><rect x="969" y="135" width="25" height="14" rx="7"/><rect x="932" y="176" width="29" height="13" rx="6.5"/></g>
-  <path d="M841 187c24 20 87 17 147-7 60-24 99-56 93-75" fill="none" stroke="#a8e4d4" stroke-width="8" stroke-linecap="round"/>
-  <text x="70" y="82" fill="#a8e4d4" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="4">PLAYER ONE / 01</text>
-  <text x="70" y="158" fill="#f7f7fb" font-family="Arial, sans-serif" font-size="53" font-weight="700" letter-spacing="1">TUDOU SUPERMAN</text>
-  <text x="73" y="202" fill="#bdc8dc" font-family="Arial, sans-serif" font-size="21" letter-spacing="2">BUILD · PLAY · KEEP EXPLORING</text>
-  <rect x="73" y="236" width="74" height="4" rx="2" fill="#a8e4d4"/><rect x="155" y="236" width="24" height="4" rx="2" fill="#f4ba76"/>
+
+  <g clip-path="url(#banner)">
+    <rect width="1200" height="256" fill="url(#background)"/>
+    <rect x="756" width="444" height="256" fill="url(#grid)"/>
+    <ellipse cx="962" cy="128" rx="232" ry="170" fill="url(#atmosphere)"/>
+
+    <g fill="none" stroke="#a8bff0" stroke-opacity=".23">
+      <circle cx="962" cy="128" r="96" stroke-dasharray="2 7"/>
+      <circle cx="962" cy="128" r="112"/>
+      <path d="M962 10v16m0 204v16M844 128h16m204 0h16"/>
+      <ellipse cx="962" cy="128" rx="170" ry="43" transform="rotate(-17 962 128)"/>
+    </g>
+
+    <circle cx="962" cy="128" r="74" fill="url(#planet)" stroke="#b8d5e7" stroke-opacity=".6"/>
+    <g clip-path="url(#sphere)" fill="none" stroke="#ddf6fa">
+      <path d="M882 107c26-10 50-8 73 4s50 14 83-2M879 137c34-16 60-15 87-3s50 13 77-2M892 162c31-11 57-9 82 1s45 6 63-1M914 187c21-6 40-4 60 2s31 2 45-3" stroke-opacity=".26"/>
+      <ellipse cx="962" cy="128" rx="38" ry="76" transform="rotate(24 962 128)" stroke-opacity=".23"/>
+      <path d="M953 55c-32 39-45 97-24 140" stroke-opacity=".16"/>
+    </g>
+
+    <g transform="rotate(-17 962 128)">
+      <path d="M792 128a170 43 0 0 0 340 0" fill="none" stroke="url(#orbit)" stroke-width="1.6"/>
+      <circle cx="1098" cy="154" r="4" fill="#d6edf4"/>
+      <circle cx="1098" cy="154" r="8" fill="none" stroke="#d6edf4" stroke-opacity=".33"/>
+    </g>
+    <g fill="#b5c9ec">
+      <circle cx="815" cy="55" r="2" opacity=".7"/>
+      <circle cx="1111" cy="63" r="2.3" opacity=".86"/>
+      <circle cx="1138" cy="188" r="1.5" opacity=".57"/>
+      <circle cx="816" cy="206" r="1.5" opacity=".57"/>
+      <path d="M1102 203v12m-6-6h12M854 55v8m-4-4h8" fill="none" stroke="#b5c9ec" stroke-opacity=".64"/>
+    </g>
+
+    <path d="M60 54h40" stroke="#a9dbe9" stroke-width="3" stroke-linecap="round"/>
+    <text x="57" y="128" fill="#f3f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="71" font-weight="700" letter-spacing="-1.6">TudouSuperman</text>
+    <text x="61" y="182" fill="#c2d8ec" font-family="Consolas, monospace" font-size="23" letter-spacing="3.2">UNITY GAME DEVELOPMENT</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="255" rx="17.5" fill="none" stroke="#7b91b6" stroke-opacity=".4"/>
 </svg>
