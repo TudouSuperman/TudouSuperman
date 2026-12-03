@@ -1,15 +1,40 @@
 <div align="center">
-  <p><img src="assets/banner.svg" width="1200" alt="TudouSuperman · Unity 游戏开发" /></p>
+  <img src="assets/banner.svg" alt="Tudou Superman — Build, play, keep exploring" width="100%" />
+</div>
 
-  <h3>你好，我是 TudouSuperman 👋</h3>
-  <p>在游戏开发的世界里，记录探索、分享工具，把想法变成可以玩的东西。</p>
+<br />
 
-  <p>
-    <strong>客户端开发</strong>　<code>Unity</code> · <code>C#</code> · <code>UnityGameFramework</code><br />
-    <strong>热更新与异步</strong>　<code>HybridCLR</code> · <code>UniTask</code><br />
-    <strong>框架与工具</strong>　模块化设计 · UI 响应式绑定 · Excel 导表<br />
-    <strong>语言探索</strong>　<code>Lua</code> · <code>C++</code>
-  </p>
+<div align="center">
 
-  <p><a href="https://github.com/TudouSuperman?tab=repositories">探索我的项目 →</a></p>
+### 你好，我是 TudouSuperman 👋
+
+**让一部分游戏开发同学先富起来。**
+
+在游戏开发的世界里，记录探索、分享工具，也把想法变成可以玩的东西。
+
+[![GitHub](https://img.shields.io/badge/GitHub-TudouSuperman-242938?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TudouSuperman)
+[![Repositories](https://img.shields.io/badge/EXPLORE-REPOSITORIES-83CDB9?style=for-the-badge&logo=github&logoColor=1b2838)](https://github.com/TudouSuperman?tab=repositories)
+
+</div>
+
+<br />
+
+## 🕹️ 精选项目
+
+| 项目 | 简介 |
+| :--- | :--- |
+| [**GameTemplate**](https://github.com/TudouSuperman/GameTemplate) | 基于 UnityGameFramework 的游戏模板，接入 HybridCLR 热更新和 UniTask 异步方案。 |
+| [**EasyFramework**](https://github.com/TudouSuperman/EasyFramework) | 基于 Unity 的纯 C# 游戏框架，以面向对象、接口和模块化的方式组织代码。 |
+
+## 🧭 探索方向
+
+`Unity`　 `C#`　 `Game Framework`　 `Lua`　 `C++`
+
+从游戏框架、开发工具到语言研究，持续学习，持续构建。
+
+<div align="center">
+  <br />
+  <a href="https://github.com/TudouSuperman?tab=repositories">查看更多项目 →</a>
+  <br /><br />
+  <sub>Thanks for stopping by. See you in the next level! ✨</sub>
 </div>
