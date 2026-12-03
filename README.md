@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Tudou Superman — Build, play, keep exploring" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Tudou Superman — Build, play, keep exploring" width="100%" />
 </div>
 
 <br />
