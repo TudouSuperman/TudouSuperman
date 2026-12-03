@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Tudou Superman</title>
+  <desc id="desc">A dark game-inspired banner with a pixel planet and stars.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#20254c"/></linearGradient>
+    <linearGradient id="planet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8d784"/><stop offset="1" stop-color="#e99b61"/></linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <g fill="#fff" opacity=".5"><circle cx="75" cy="51" r="2"/><circle cx="680" cy="60" r="2"/><circle cx="754" cy="248" r="2"/><circle cx="1101" cy="62" r="2"/><circle cx="1131" cy="245" r="2"/><circle cx="620" cy="204" r="1.5"/><circle cx="828" cy="58" r="1.5"/></g>
+  <g fill="#a8e4d4" opacity=".8"><path d="M738 100h4v12h-4z M734 104h12v4h-12z"/><path d="M1090 172h4v12h-4z M1086 176h12v4h-12z"/></g>
+  <circle cx="953" cy="156" r="93" fill="#a8e4d4" opacity=".08"/>
+  <circle cx="953" cy="156" r="70" fill="url(#planet)"/>
+  <g fill="#c77a4f" opacity=".45"><rect x="914" y="118" width="21" height="12" rx="6"/><rect x="969" y="135" width="25" height="14" rx="7"/><rect x="932" y="176" width="29" height="13" rx="6.5"/></g>
+  <path d="M841 187c24 20 87 17 147-7 60-24 99-56 93-75" fill="none" stroke="#a8e4d4" stroke-width="8" stroke-linecap="round"/>
+  <text x="70" y="82" fill="#a8e4d4" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="4">PLAYER ONE / 01</text>
+  <text x="70" y="158" fill="#f7f7fb" font-family="Arial, sans-serif" font-size="53" font-weight="700" letter-spacing="1">TUDOU SUPERMAN</text>
+  <text x="73" y="202" fill="#bdc8dc" font-family="Arial, sans-serif" font-size="21" letter-spacing="2">BUILD · PLAY · KEEP EXPLORING</text>
+  <rect x="73" y="236" width="74" height="4" rx="2" fill="#a8e4d4"/><rect x="155" y="236" width="24" height="4" rx="2" fill="#f4ba76"/>
+</svg>
